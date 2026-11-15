@@ -59,3 +59,9 @@ docker-compose.override.yml
 tmp/
 temp/
 *.tmp
+
+# AI Agents & Context Directories
+.agent/
+.agents/
+.gemini/
+.system_generated/
