@@ -4,7 +4,7 @@
   "description": "Frontend for Stocky SaaS stock management system",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --port 2600 --strictPort",
     "build": "vite build",
     "preview": "vite preview",
     "test": "vitest run",

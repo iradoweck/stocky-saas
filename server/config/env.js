@@ -5,8 +5,8 @@ dotenv.config();
 export const config = {
   // Server
   NODE_ENV: process.env.NODE_ENV || 'development',
-  PORT: parseInt(process.env.PORT || '5000', 10),
-  API_URL: process.env.API_URL || 'http://localhost:5000',
+  PORT: parseInt(process.env.PORT || '2601', 10),
+  API_URL: process.env.API_URL || 'http://localhost:2601',
 
   // Database
   MONGODB_URI: process.env.MONGODB_URI || 'mongodb://localhost:27017/stocky-saas',
